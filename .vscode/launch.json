@@ -1,14 +1,11 @@
 {
-    // Use IntelliSense to learn about possible attributes.
-    // Hover to view descriptions of existing attributes.
-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Python Debugger: Current File with Arguments",
+            "name": "Translate and review subtitles",
             "type": "debugpy",
             "request": "launch",
-            "program": "${file}",
+            "program": "src/translate_sub.py",
             "console": "integratedTerminal",
             "args": [
                 "--language",
@@ -18,7 +15,8 @@
                 "--files",
                 "/home/brito/Documents/repos/bakianime/S01E01-The World's Strongest Senior.mkv",
                 "--output-dir",
-                "/home/brito/Documents/repos/bakianime-translated/"
+                "/home/brito/Documents/repos/bakianime-translated/",
+                "--review"
             ]
         }
     ]
